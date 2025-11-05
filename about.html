@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me 🌈</title>
+
+    <!-- Poppins font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌈</text></svg>">
+
+    <style>
+        :root {
+            --body-font: 'Poppins', Arial, sans-serif;
+        }
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: var(--body-font);
+            background: linear-gradient(45deg, #ffcdd2, #f8bbd0, #e1bee7, #bbdefb, #b2ebf2, #c8e6c9);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #3b3b3b;
+            line-height: 1.1;
+        }
+
+        .hobby {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+        }
+        .hobby span {
+            font-size: 24px;
+            margin-right: 10px;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>About me</h1>
+    </header>
+
+    <main>
+        <!-- Example content -->
+        <p>Hello — this is my about section. I am a passionate progammer with a love for UI/UX design!.</p>
+
+        <div class="hobby">
+            <div style="display:flex;flex-direction:column;gap:10px;">
+                <div style="display:flex;align-items:center;">
+                    <span style="font-size:24px;margin-right:10px;">🎨</span>
+                    <div>
+                        <strong>Design</strong>
+                        <div>I enjoy playing</div>
+                    </div>
+                </div>
+
+                <div style="display:flex;align-items:center;">
+                    <span style="font-size:24px;margin-right:10px;">📚</span>
+                    <div>
+                        <strong>Reading</strong>
+                        <div>I love diving into novels and tech articles</div>
+                    </div>
+                </div>
+
+                <div style="display:flex;align-items:center;">
+                    <span style="font-size:24px;margin-right:10px;">🎸</span>
+                    <div>
+                        <strong>Playing instruments</strong>
+                        <div>I enjoy playing guitar and piano</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
